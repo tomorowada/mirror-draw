@@ -4,11 +4,11 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>Unity Web Player | Mirror_Draw</title>
-<style>html,body{margin:0;height:100%;overflow:hidden;background:#fff}canvas{display:block;width:100vw!important;height:100vh!important}</style>
+  <style>html,body{margin:0;height:100%;overflow:hidden;background:#fff;touch-action:none}canvas{display:block;width:100vw!important;height:100vh!important;touch-action:none}</style>
   </head>
   <body style="text-align: center; padding: 0; border: 0; margin: 0;">
     <canvas id="unity-canvas" width=960 height=600 tabindex="-1" style="width: 960px; height: 600px; background: #231F20"></canvas>
-    <script src="Build/BuildAndRun.loader.js"></script>
+    <script src="Build/BuildAndRun_touch.loader.js"></script>
     <script>
       if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
         // Mobile device style: fill the whole browser client area with the game canvas:
@@ -28,9 +28,9 @@
 
       createUnityInstance(document.querySelector("#unity-canvas"), {
         arguments: [],
-        dataUrl: "Build/BuildAndRun.data.unityweb",
-        frameworkUrl: "Build/BuildAndRun.framework.js.unityweb",
-        codeUrl: "Build/BuildAndRun.wasm.unityweb",
+        dataUrl: "Build/BuildAndRun_touch.data.unityweb",
+        frameworkUrl: "Build/BuildAndRun_touch.framework.js.unityweb",
+        codeUrl: "Build/BuildAndRun_touch.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "Mirror_Draw",
